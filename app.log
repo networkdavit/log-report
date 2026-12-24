@@ -1,5 +1,0 @@
-2024-05-01T10:00:01 web-01 INFO request accepted
-2024-05-01T10:00:04 web-01 ERROR timeout while reading
-2024-05-01T10:01:11 web-02 ERROR connection refused
-2024-05-01T10:02:30 web-01 ERROR timeout while reading
-2024-05-01T10:03:05 web-02 INFO ok
